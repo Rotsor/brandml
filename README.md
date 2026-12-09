@@ -1,4 +1,7 @@
-# brandml
+<h1 align="center">
+  <img src="assets/logo.jpg" width="420"
+       alt="brandml: OCaml-style parametric polymorphism in Rust">
+</h1>
 
 A proof of concept: OCaml-style polymorphism in Rust, using lifetimes ("brands")
 instead of type parameters as type variables.
