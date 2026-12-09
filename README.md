@@ -23,6 +23,9 @@ only over lifetimes can't inspect them and is compiled once. This crate uses tha
   `type 'a nested = Nil | Cons of 'a * ('a * 'a) nested`. The same `length` written
   with type generics fails with "reached the recursion limit while instantiating".
 
+For why this works, and how it compares with GhostCell, `generativity`, branded
+indices and Haskell's `ST` monad, see [docs/DESIGN.md](docs/DESIGN.md).
+
 ## Running
 
 ```
