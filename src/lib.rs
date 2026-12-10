@@ -65,7 +65,7 @@
 
 #![doc(
     html_logo_url = "https://raw.githubusercontent.com/Rotsor/brandml/main/assets/logo-mark.png",
-    html_favicon_url = "https://raw.githubusercontent.com/Rotsor/brandml/main/assets/logo-mark.png"
+    html_favicon_url = "https://raw.githubusercontent.com/Rotsor/brandml/main/assets/favicon.ico"
 )]
 
 use std::marker::PhantomData;
